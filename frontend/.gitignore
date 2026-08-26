@@ -1,5 +1,3 @@
-# Production
-environment.development.ts
 
 # Compiled output
 /dist
