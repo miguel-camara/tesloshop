@@ -1,0 +1,54 @@
+server:
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: teslo-shop
+  datasource:
+    # Full JDBC URL (Neon or local). Example Neon:
+    # jdbc:postgresql://ep-xxxx-pooler.region.aws.neon.tech/neondb?sslmode=require
+    url: ${DB_URL:}
+    username: ${DB_USERNAME:}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: false
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+
+app:
+  host-api: ${HOST_API:/api}
+  gcs:
+    bucket: ${GCS_BUCKET:teslo-shop}
+    products-prefix: ${GCS_PRODUCTS_PREFIX:products}
+  jwt:
+    secret: ${JWT_SECRET:}
+    expiration: ${JWT_EXPIRATION:7200}
+  rate-limit:
+    enabled: ${RATE_LIMIT_ENABLED:true}
+    default-limit: ${RATE_LIMIT_DEFAULT:80}
+    default-window-seconds: ${RATE_LIMIT_DEFAULT_WINDOW:300}
+    auth-limit: ${RATE_LIMIT_AUTH:5}
+    auth-window-seconds: ${RATE_LIMIT_AUTH_WINDOW:3600}
+
+springdoc:
+  api-docs:
+    enabled: ${SWAGGER_ENABLED:}
+  swagger-ui:
+    enabled: ${SWAGGER_ENABLED:}
+    path: /swagger-ui.html
+
+logging:
+  level:
+    org.hibernate.SQL: warn

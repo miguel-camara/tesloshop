@@ -1,0 +1,22 @@
+<div class="card card-compact bg-base-100 shadow-xl animate-fadeIn mx-5">
+  <figure class="aspect-square bg-base-200">
+    <product-image
+      [image]="product().images"
+      [alt]="product().title"
+      containerClass="w-full h-full aspect-square"
+      imgClass="w-full h-full object-cover"
+    />
+  </figure>
+  <div class="card-body">
+    <h2
+      class="card-title font-montserrat text-accent text-lg hover:underline cursor-pointer"
+      [routerLink]="['/product', product().slug]"
+    >
+      {{ product().title }}
+    </h2>
+    <p>{{ product().description | slice: 0 : 70 }}...</p>
+    <div class="card-actions justify-end">
+      <a class="link link-accent" [routerLink]="['/product', product().slug]"> Ver producto </a>
+    </div>
+  </div>
+</div>
