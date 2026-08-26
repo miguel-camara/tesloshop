@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ejemplo-demo.netlify.app/#/">Ver demo en vivo</a>
+  <a href="https://teslo-shop-app-miguel.netlify.app/#/">Ver demo en vivo</a>
 </p>
 
 ---
@@ -306,10 +306,9 @@ Inicia sesión con `admin@google.com` / `Abc123` para entrar al panel admin.
 
 ## Demo
 
-| Recurso       | URL (prueba)                                        |
-| ------------- | --------------------------------------------------- |
-| Frontend      | https://ejemplo-demo.netlify.app/#/                 |
-| API / Swagger | https://ejemplo-api.example.com/api/swagger-ui.html |
+| Recurso  | URL (prueba)                                 |
+| -------- | -------------------------------------------- |
+| Frontend | https://teslo-shop-app-miguel.netlify.app/#/ |
 
 ---
 
